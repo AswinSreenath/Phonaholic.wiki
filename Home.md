@@ -1,1 +1,1 @@
-Introduction[intro](https://github.com/AswinSreenath/Phonaholic/wiki/Introduction)
+[Introduction](https://github.com/AswinSreenath/Phonaholic/wiki/Introduction)
